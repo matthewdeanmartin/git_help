@@ -1,0 +1,12 @@
+[project]
+name = "git-help"
+version = "0.1.0"
+description = "Small git/GitHub helper scripts"
+requires-python = ">=3.11"
+dependencies = [
+    "gitpython",
+    "pygithub",
+]
+
+[tool.uv]
+package = false
